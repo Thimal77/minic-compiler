@@ -1,0 +1,18 @@
+1 ID iffy
+1 GE >=
+1 NUM 10
+1 ID if2
+1 ID While
+1 IF if
+2 LT <
+2 LE <=
+2 ASSIGN =
+2 EQ ==
+2 NOT !
+2 NE !=
+2 ID x
+2 MINUS -
+2 MINUS -
+2 MINUS -
+2 ID y
+3 EOF

@@ -1,0 +1,16 @@
+(program
+  (func int sum (params (param int n))
+    (block
+      (var int total 0)
+      (while (> n 0)
+        (block
+          (expr (= total (+ total n)))
+          (expr (= n (- n 1)))))
+      (return total)))
+  (func void main (params)
+    (block
+      (print (call sum 10))
+      (var bool big (> (call sum 10) 50))
+      (if big
+        (print 1)
+        (print 0)))))

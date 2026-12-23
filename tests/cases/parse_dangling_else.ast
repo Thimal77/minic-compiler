@@ -1,0 +1,7 @@
+(program
+  (func void main (params)
+    (block
+      (if a
+        (if b
+          (expr (= x 1))
+          (expr (= x 2)))))))
