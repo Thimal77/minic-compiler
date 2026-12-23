@@ -1,0 +1,11 @@
+1 INT int
+1 BOOL bool
+1 VOID void
+1 IF if
+1 ELSE else
+1 WHILE while
+1 RETURN return
+1 PRINT print
+1 TRUE true
+1 FALSE false
+2 EOF

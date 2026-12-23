@@ -1,0 +1,5 @@
+(program
+  (func void main (params)
+    (block
+      (expr (neg (neg x)))
+      (expr (! (! b))))))

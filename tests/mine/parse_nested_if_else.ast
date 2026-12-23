@@ -1,0 +1,5 @@
+(program
+  (func void main (params)
+    (block
+      (if ok
+        (if big (print 1) (print 2))))))

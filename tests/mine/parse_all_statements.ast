@@ -1,0 +1,7 @@
+(program
+  (func int main (params)
+    (block
+      (var int a 0)
+      (while (< a 10) (expr (= a (+ a 1))))
+      (block)
+      (return a))))

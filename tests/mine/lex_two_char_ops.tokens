@@ -1,0 +1,10 @@
+1 LT <
+1 LE <=
+1 NOT !
+1 NE !=
+2 ID x
+2 MINUS -
+2 MINUS -
+2 MINUS -
+2 ID y
+3 EOF

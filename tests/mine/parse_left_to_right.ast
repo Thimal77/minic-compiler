@@ -1,0 +1,5 @@
+(program
+  (func void main (params)
+    (block
+      (expr (- (- a b) c))
+      (expr (== (== a b) c)))))

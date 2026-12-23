@@ -1,0 +1,6 @@
+1 INT int
+1 ID x
+1 ASSIGN =
+1 NUM 5
+1 SEMI ;
+2 EOF
